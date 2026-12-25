@@ -6,6 +6,8 @@
 
 🌐 [Visit Website](https://nicky203dsasd.github.io/Resume-warayut/)
 
+---
+
 ## 🇨🇳 แผนผังรากศัพท์ภาษาจีน
 
 ![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/chaina/main/preview.png)
