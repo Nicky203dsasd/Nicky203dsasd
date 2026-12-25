@@ -12,8 +12,8 @@
 
 เว็บไซต์แผนที่แนะนำสถานที่ภายในมหาวิทยาลัย
 
-![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/map-rmutto/main/map1.png)
+![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/rmutto-map/main/map1.png)
 
-🌐 [Visit Website](https://warayutpop50-commits.github.io/map-rmutto/)
+🌐 [Visit Website](https://nicky203dsasd.github.io/rmutto-map/)
 
-📁 [View Source Code](https://github.com/warayutpop50-commits/map-rmutto)
+📁 [View Source Code](https://nicky203dsasd.github.io/rmutto-map/)
