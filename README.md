@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Welcome to My GitHub Profile
 
-<!--
-**Nicky203dsasd/Nicky203dsasd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌐 My Projects
 
-Here are some ideas to get you started:
+### 🇨🇳 214 Radicals - แผนผังรากศัพท์ภาษาจีน
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/chaina/main/preview.png)
+
+[Visit Website](https://warayutpop50-commits.github.io/22223wss/)
+
+### 🗺️ RMUTTO MAP
+
+[Visit Website](https://warayutpop50-commits.github.io/map-rmutto/)
