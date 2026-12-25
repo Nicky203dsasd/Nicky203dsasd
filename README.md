@@ -17,4 +17,3 @@
 
 🌐 [Visit Website](https://nicky203dsasd.github.io/rmutto-map/)
 
-📁 [View Source Code](https://nicky203dsasd.github.io/rmutto-map/)
