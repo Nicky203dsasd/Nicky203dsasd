@@ -2,7 +2,7 @@
 
 ## resume
 
-![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/Resume-warayut/resume.png)
+![214 Radicals](https://raw.githubusercontent.com/Nicky203dsasd/Resume-warayut/main/resume.png)
 
 🌐 [Visit Website](https://nicky203dsasd.github.io/Resume-warayut/)
 
